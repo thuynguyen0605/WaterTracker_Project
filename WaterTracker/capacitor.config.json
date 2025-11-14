@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.watertracker",
+  "appName": "Water Tracker",
+  "webDir": "build",
+  "bundledWebRuntime": false
+}
